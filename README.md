@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-24-476f775b/kidomaruu/pump-fun-6h-paper-sprint-20261225/rank.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-24-476f775b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-pump-fun-6h-paper-sprint-dec-24-476f775b)
 [![reward](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-24-476f775b/kidomaruu/pump-fun-6h-paper-sprint-20261225/reward.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-24-476f775b?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-pump-fun-6h-paper-sprint-dec-24-476f775b)
 
-Near-completion ride paper-trading bot for the pump.fun 6-hour replay: it buys only curves already holding 54-65 SOL of real reserve (most of the way to completion) while recent net flow is non-negative, pyramids cap-sized slices into one concentrated position scaled to equity, and exits on a hard stop, trailing stop, flow collapse, or time stop. Tiny guardrail round trips keep the coin-count bar covered.
+Crowd-dip press ladder paper-trading bot for the Pump.fun 6H sprint: enters liquid curves after a broad crowd pullback, presses into confirmed strength, banks in tiers, and exits on trailing drawdown or stagnation.
 
 ## Run it
 
